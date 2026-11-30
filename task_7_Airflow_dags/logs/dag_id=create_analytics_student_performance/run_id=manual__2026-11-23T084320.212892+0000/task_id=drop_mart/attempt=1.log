@@ -1,0 +1,19 @@
+[2026-11-23T08:43:38.758+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-11-23T08:43:39.079+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: create_analytics_student_performance.drop_mart manual__2026-11-23T08:43:20.212892+00:00 [queued]>
+[2026-11-23T08:43:39.178+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: create_analytics_student_performance.drop_mart manual__2026-11-23T08:43:20.212892+00:00 [queued]>
+[2026-11-23T08:43:39.181+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2026-11-23T08:43:39.288+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): drop_mart> on 2026-11-23 08:43:20.212892+00:00
+[2026-11-23T08:43:39.452+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'create_analytics_student_performance', 'drop_mart', 'manual__2026-11-23T08:43:20.212892+00:00', '--job-id', '34', '--raw', '--subdir', 'DAGS_FOLDER/create_student_performance_dag.py', '--cfg-path', '/tmp/tmpyad7cicr']
+[2026-11-23T08:43:39.494+0000] {standard_task_runner.py:105} INFO - Job 34: Subtask drop_mart
+[2026-11-23T08:43:39.483+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=257) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-11-23T08:43:39.499+0000] {standard_task_runner.py:72} INFO - Started process 258 to run task
+[2026-11-23T08:43:40.307+0000] {task_command.py:467} INFO - Running <TaskInstance: create_analytics_student_performance.drop_mart manual__2026-11-23T08:43:20.212892+00:00 [running]> on host c6c7931c3669
+[2026-11-23T08:43:41.846+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='create_analytics_student_performance' AIRFLOW_CTX_TASK_ID='drop_mart' AIRFLOW_CTX_EXECUTION_DATE='2026-11-23T08:43:20.212892+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-23T08:43:20.212892+00:00'
+[2026-11-23T08:43:41.855+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-11-23T08:43:42.012+0000] {logging_mixin.py:190} INFO - Параметры подключения: {'host': 'host.docker.internal', 'port': '5433', 'database': 'my_db_gayfullina', 'user': 'gayfullina'}
+[2026-11-23T08:43:43.072+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-11-23T08:43:43.137+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-11-23T08:43:43.141+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=create_analytics_student_performance, task_id=drop_mart, run_id=manual__2026-11-23T08:43:20.212892+00:00, execution_date=20261123T084320, start_date=20261123T084339, end_date=20261123T084343
+[2026-11-23T08:43:43.329+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-11-23T08:43:43.464+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-11-23T08:43:43.476+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

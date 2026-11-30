@@ -5,15 +5,16 @@ services:
     build: .
     container_name: postgres_logs_db
     environment:
-      POSTGRES_USER: user
-      POSTGRES_PASSWORD: password
-      POSTGRES_DB: user_logs_db
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+      SECRET_HASH: ${SECRET_HASH}
     ports:
-      - "5432:5432"
+      - "${DB_PORT}:5432"
     volumes:
-      - pgdata:/var/lib/postgresql/data
+      - ${VOLUME_NAME}:/var/lib/postgresql/data
       - ./datasets:/datasets
       - ./init.sh:/docker-entrypoint-initdb.d/init.sh
 
 volumes:
-  pgdata:
+  pgdata_IU5-23:   # Имя тома должно совпадать со значением VOLUME_NAME из .env

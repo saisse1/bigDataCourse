@@ -1,0 +1,21 @@
+[2026-11-23T08:43:19.781+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-11-23T08:43:21.238+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: create_analytics_mart.create_student_mart manual__2026-11-23T08:43:13.169357+00:00 [queued]>
+[2026-11-23T08:43:21.415+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: create_analytics_mart.create_student_mart manual__2026-11-23T08:43:13.169357+00:00 [queued]>
+[2026-11-23T08:43:21.495+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-11-23T08:43:21.681+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): create_student_mart> on 2026-11-23 08:43:13.169357+00:00
+[2026-11-23T08:43:21.953+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=252) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-11-23T08:43:21.874+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'create_analytics_mart', 'create_student_mart', 'manual__2026-11-23T08:43:13.169357+00:00', '--job-id', '33', '--raw', '--subdir', 'DAGS_FOLDER/create_mart_dag.py', '--cfg-path', '/tmp/tmpua6erwf5']
+[2026-11-23T08:43:21.961+0000] {standard_task_runner.py:72} INFO - Started process 255 to run task
+[2026-11-23T08:43:21.963+0000] {standard_task_runner.py:105} INFO - Job 33: Subtask create_student_mart
+[2026-11-23T08:43:22.821+0000] {task_command.py:467} INFO - Running <TaskInstance: create_analytics_mart.create_student_mart manual__2026-11-23T08:43:13.169357+00:00 [running]> on host c6c7931c3669
+[2026-11-23T08:43:25.684+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='create_analytics_mart' AIRFLOW_CTX_TASK_ID='create_student_mart' AIRFLOW_CTX_EXECUTION_DATE='2026-11-23T08:43:13.169357+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-23T08:43:13.169357+00:00'
+[2026-11-23T08:43:25.702+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-11-23T08:43:25.999+0000] {logging_mixin.py:190} INFO - Подключение к host.docker.internal:5433 ...
+[2026-11-23T08:43:48.608+0000] {logging_mixin.py:190} INFO - Витрина обновлена. Записей: 272
+[2026-11-23T08:43:48.614+0000] {logging_mixin.py:190} INFO - Витрина успешно создана/обновлена.
+[2026-11-23T08:43:48.644+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-11-23T08:43:48.830+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-11-23T08:43:48.834+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=create_analytics_mart, task_id=create_student_mart, run_id=manual__2026-11-23T08:43:13.169357+00:00, execution_date=20261123T084313, start_date=20261123T084321, end_date=20261123T084348
+[2026-11-23T08:43:49.949+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-11-23T08:43:50.655+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-11-23T08:43:51.180+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

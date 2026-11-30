@@ -1,0 +1,773 @@
+[2026-11-21T07:26:59.132+0000] {processor.py:186} INFO - Started process (PID=7122) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:26:59.201+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:27:00.302+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:27:00.138+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:27:33.814+0000] {processor.py:186} INFO - Started process (PID=7139) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:27:33.819+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:27:33.893+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:27:33.889+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:27:34.703+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:27:35.353+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:27:35.352+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:27:35.520+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:27:35.519+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:27:35.627+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 1.941 seconds
+[2026-11-21T07:28:06.659+0000] {processor.py:186} INFO - Started process (PID=7156) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:28:06.664+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:28:06.674+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:28:06.673+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:28:06.769+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:28:06.840+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:28:06.839+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:28:06.880+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:28:06.879+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:28:06.949+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.307 seconds
+[2026-11-21T07:28:37.388+0000] {processor.py:186} INFO - Started process (PID=7173) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:28:37.392+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:28:37.405+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:28:37.404+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:28:37.480+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:28:37.550+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:28:37.550+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:28:37.582+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:28:37.581+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:28:37.657+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.285 seconds
+[2026-11-21T07:29:08.679+0000] {processor.py:186} INFO - Started process (PID=7189) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:29:08.692+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:29:08.759+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:29:08.750+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:29:09.186+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:29:11.145+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:29:11.143+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:29:11.463+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:29:11.463+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:29:11.878+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 3.390 seconds
+[2026-11-21T07:29:43.244+0000] {processor.py:186} INFO - Started process (PID=7205) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:29:43.286+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:29:43.428+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:29:43.419+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:29:43.660+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:29:43.871+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:29:43.870+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:29:43.968+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:29:43.967+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:29:44.186+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 1.323 seconds
+[2026-11-21T07:30:14.661+0000] {processor.py:186} INFO - Started process (PID=7221) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:30:14.666+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:30:14.679+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:30:14.677+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:30:14.861+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:30:15.115+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:30:15.113+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:30:15.205+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:30:15.205+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:30:15.376+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.748 seconds
+[2026-11-21T07:30:46.116+0000] {processor.py:186} INFO - Started process (PID=7243) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:30:46.152+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:30:46.249+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:30:46.239+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:30:46.768+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:30:46.940+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:30:46.939+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:30:47.082+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:30:47.081+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:30:47.278+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 1.441 seconds
+[2026-11-21T07:31:18.258+0000] {processor.py:186} INFO - Started process (PID=7259) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:31:18.263+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:31:18.273+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:31:18.271+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:31:18.414+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:31:18.530+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:31:18.528+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:31:18.600+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:31:18.600+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:31:18.684+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.449 seconds
+[2026-11-21T07:31:49.190+0000] {processor.py:186} INFO - Started process (PID=7277) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:31:49.218+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:31:49.300+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:31:49.292+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:31:49.497+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:31:49.595+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:31:49.594+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:31:49.646+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:31:49.645+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:31:49.714+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.560 seconds
+[2026-11-21T07:32:20.258+0000] {processor.py:186} INFO - Started process (PID=7293) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:32:20.265+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:32:20.277+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:32:20.276+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:32:20.470+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:32:20.688+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:32:20.687+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:32:20.902+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:32:20.901+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:32:21.040+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.807 seconds
+[2026-11-21T07:32:51.485+0000] {processor.py:186} INFO - Started process (PID=7309) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:32:51.489+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:32:51.500+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:32:51.498+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:32:51.623+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:32:51.733+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:32:51.732+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:32:51.794+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:32:51.793+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:32:51.882+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.436 seconds
+[2026-11-21T07:33:22.126+0000] {processor.py:186} INFO - Started process (PID=7325) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:33:22.130+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:33:22.141+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:33:22.139+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:33:22.265+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:33:22.358+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:33:22.357+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:33:22.420+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:33:22.419+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:33:22.495+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.396 seconds
+[2026-11-21T07:33:52.864+0000] {processor.py:186} INFO - Started process (PID=7341) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:33:52.869+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:33:52.878+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:33:52.877+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:33:53.045+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:33:53.170+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:33:53.169+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:33:53.438+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:33:53.436+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:33:53.548+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.714 seconds
+[2026-11-21T07:34:23.794+0000] {processor.py:186} INFO - Started process (PID=7357) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:34:23.797+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:34:23.806+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:34:23.804+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:34:23.952+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:34:24.039+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:34:24.038+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:34:24.094+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:34:24.093+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:34:24.171+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.404 seconds
+[2026-11-21T07:34:54.531+0000] {processor.py:186} INFO - Started process (PID=7373) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:34:54.537+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:34:54.550+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:34:54.549+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:34:54.699+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:34:54.847+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:34:54.846+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:34:54.910+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:34:54.909+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:34:54.990+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.495 seconds
+[2026-11-21T07:35:25.227+0000] {processor.py:186} INFO - Started process (PID=7389) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:35:25.232+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:35:25.242+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:35:25.241+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:35:25.361+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:35:25.454+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:35:25.453+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:35:25.505+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:35:25.504+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:35:25.598+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.393 seconds
+[2026-11-21T07:35:56.159+0000] {processor.py:186} INFO - Started process (PID=7406) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:35:56.164+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:35:56.183+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:35:56.179+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:35:56.337+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:35:56.453+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:35:56.452+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:35:56.517+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:35:56.516+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:35:56.614+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.492 seconds
+[2026-11-21T07:36:26.857+0000] {processor.py:186} INFO - Started process (PID=7422) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:36:26.862+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:36:26.874+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:36:26.873+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:36:26.992+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:36:27.099+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:36:27.098+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:36:27.165+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:36:27.165+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:36:27.258+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.427 seconds
+[2026-11-21T07:36:58.040+0000] {processor.py:186} INFO - Started process (PID=7438) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:36:58.046+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:36:58.057+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:36:58.055+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:36:58.164+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:36:58.267+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:36:58.266+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:36:58.329+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:36:58.329+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:36:58.399+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.380 seconds
+[2026-11-21T07:37:29.284+0000] {processor.py:186} INFO - Started process (PID=7454) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:37:29.288+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:37:29.298+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:37:29.297+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:37:29.420+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:37:29.518+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:37:29.517+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:37:29.578+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:37:29.576+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:37:29.657+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.395 seconds
+[2026-11-21T07:38:00.013+0000] {processor.py:186} INFO - Started process (PID=7470) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:38:00.019+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:38:00.033+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:38:00.029+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:38:00.207+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:38:00.379+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:38:00.378+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:38:00.496+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:38:00.495+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:38:00.639+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.675 seconds
+[2026-11-21T07:38:31.255+0000] {processor.py:186} INFO - Started process (PID=7486) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:38:31.259+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:38:31.269+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:38:31.268+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:38:31.409+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:38:31.525+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:38:31.524+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:38:31.591+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:38:31.590+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:38:31.676+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.454 seconds
+[2026-11-21T07:39:02.529+0000] {processor.py:186} INFO - Started process (PID=7502) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:39:02.534+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:39:02.545+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:39:02.544+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:39:02.666+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:39:02.829+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:39:02.828+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:39:02.885+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:39:02.885+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:39:02.962+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.462 seconds
+[2026-11-21T07:39:33.243+0000] {processor.py:186} INFO - Started process (PID=7519) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:39:33.250+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:39:33.264+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:39:33.262+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:39:33.377+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:39:33.488+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:39:33.487+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:39:33.586+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:39:33.585+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:39:33.737+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.515 seconds
+[2026-11-21T07:40:04.132+0000] {processor.py:186} INFO - Started process (PID=7535) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:40:04.137+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:40:04.149+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:40:04.148+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:40:04.269+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:40:04.368+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:40:04.367+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:40:04.422+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:40:04.421+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:40:04.495+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.386 seconds
+[2026-11-21T07:40:35.150+0000] {processor.py:186} INFO - Started process (PID=7551) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:40:35.155+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:40:35.175+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:40:35.173+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:40:35.295+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:40:35.387+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:40:35.386+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:40:35.443+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:40:35.442+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:40:35.511+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.390 seconds
+[2026-11-21T07:41:06.421+0000] {processor.py:186} INFO - Started process (PID=7567) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:41:06.426+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:41:06.439+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:41:06.437+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:41:06.571+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:41:06.674+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:41:06.673+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:41:06.748+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:41:06.748+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:41:06.820+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.430 seconds
+[2026-11-21T07:41:37.254+0000] {processor.py:186} INFO - Started process (PID=7583) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:41:37.258+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:41:37.264+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:41:37.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:41:37.340+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:41:37.482+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:41:37.480+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:41:37.645+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:41:37.644+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:41:37.791+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.553 seconds
+[2026-11-21T07:42:08.566+0000] {processor.py:186} INFO - Started process (PID=7599) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:42:08.570+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:42:08.590+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:42:08.588+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:42:08.738+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:42:08.854+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:42:08.853+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:42:08.920+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:42:08.919+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:42:09.010+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.469 seconds
+[2026-11-21T07:42:39.885+0000] {processor.py:186} INFO - Started process (PID=7616) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:42:39.894+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:42:39.926+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:42:39.924+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:42:40.123+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:42:40.286+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:42:40.285+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:42:40.432+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:42:40.430+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:42:40.584+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.746 seconds
+[2026-11-21T07:43:11.532+0000] {processor.py:186} INFO - Started process (PID=7632) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:43:11.537+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:43:11.551+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:43:11.550+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:43:11.671+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:43:11.812+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:43:11.811+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:43:11.895+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:43:11.894+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:43:11.979+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.502 seconds
+[2026-11-21T07:43:42.817+0000] {processor.py:186} INFO - Started process (PID=7648) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:43:42.822+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:43:42.836+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:43:42.834+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:43:42.973+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:43:43.087+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:43:43.087+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:43:43.209+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:43:43.208+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:43:43.346+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.560 seconds
+[2026-11-21T07:44:14.294+0000] {processor.py:186} INFO - Started process (PID=7664) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:44:14.298+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:44:14.313+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:44:14.311+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:44:14.454+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:44:14.540+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:44:14.539+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:44:14.660+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:44:14.659+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:44:14.824+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.580 seconds
+[2026-11-21T07:44:45.631+0000] {processor.py:186} INFO - Started process (PID=7680) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:44:45.639+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:44:45.661+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:44:45.658+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:44:45.837+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:44:45.944+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:44:45.943+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:44:46.012+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:44:46.012+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:44:46.152+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.571 seconds
+[2026-11-21T07:45:17.007+0000] {processor.py:186} INFO - Started process (PID=7696) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:45:17.012+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:45:17.021+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:45:17.020+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:45:17.141+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:45:17.282+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:45:17.281+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:45:17.382+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:45:17.381+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:45:17.479+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.500 seconds
+[2026-11-21T07:45:48.358+0000] {processor.py:186} INFO - Started process (PID=7712) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:45:48.365+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:45:48.384+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:45:48.381+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:45:48.570+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:45:48.679+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:45:48.678+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:45:48.731+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:45:48.730+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:45:48.822+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.509 seconds
+[2026-11-21T07:46:19.625+0000] {processor.py:186} INFO - Started process (PID=7728) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:46:19.630+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:46:19.647+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:46:19.645+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:46:19.788+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:46:20.008+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:46:20.005+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:46:20.165+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:46:20.164+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:46:20.299+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.702 seconds
+[2026-11-21T07:46:50.994+0000] {processor.py:186} INFO - Started process (PID=7744) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:46:50.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:46:51.014+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:46:51.012+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:46:51.185+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:46:51.314+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:46:51.309+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:46:51.397+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:46:51.396+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:46:51.493+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.541 seconds
+[2026-11-21T07:47:21.761+0000] {processor.py:186} INFO - Started process (PID=7760) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:47:21.773+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:47:21.798+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:47:21.795+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:47:21.973+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:47:22.079+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:47:22.078+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:47:22.127+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:47:22.126+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:47:22.195+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.484 seconds
+[2026-11-21T07:47:52.976+0000] {processor.py:186} INFO - Started process (PID=7776) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:47:52.984+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:47:52.998+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:47:52.997+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:47:53.129+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:47:53.247+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:47:53.246+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:47:53.319+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:47:53.318+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:47:53.425+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.486 seconds
+[2026-11-21T07:48:24.329+0000] {processor.py:186} INFO - Started process (PID=7799) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:48:24.337+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:48:24.354+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:48:24.352+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:48:24.579+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:48:24.660+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:48:24.659+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:48:24.711+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:48:24.711+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:48:24.778+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.503 seconds
+[2026-11-21T07:48:55.600+0000] {processor.py:186} INFO - Started process (PID=7815) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:48:55.604+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:48:55.613+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:48:55.612+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:48:55.739+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:48:55.845+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:48:55.844+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:48:55.910+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:48:55.910+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:48:55.991+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.424 seconds
+[2026-11-21T07:49:26.894+0000] {processor.py:186} INFO - Started process (PID=7831) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:49:26.899+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:49:26.918+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:49:26.915+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:49:27.037+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:49:27.134+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:49:27.134+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:49:27.201+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:49:27.200+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:49:27.280+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.429 seconds
+[2026-11-21T07:49:58.069+0000] {processor.py:186} INFO - Started process (PID=7847) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:49:58.074+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:49:58.088+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:49:58.086+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:49:58.221+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:49:58.402+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:49:58.400+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:49:58.598+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:49:58.597+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:49:58.674+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.649 seconds
+[2026-11-21T07:50:29.434+0000] {processor.py:186} INFO - Started process (PID=7863) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:50:29.443+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:50:29.463+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:50:29.462+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:50:29.604+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:50:29.725+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:50:29.724+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:50:29.799+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:50:29.798+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:50:29.901+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.511 seconds
+[2026-11-21T07:51:00.871+0000] {processor.py:186} INFO - Started process (PID=7879) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:51:00.877+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:51:00.895+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:51:00.892+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:51:01.046+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:51:01.138+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:51:01.137+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:51:01.219+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:51:01.219+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:51:01.307+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.500 seconds
+[2026-11-21T07:51:32.190+0000] {processor.py:186} INFO - Started process (PID=7895) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:51:32.195+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:51:32.207+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:51:32.206+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:51:32.363+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:51:32.473+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:51:32.473+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:51:32.541+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:51:32.540+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:51:32.612+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.477 seconds
+[2026-11-21T07:52:02.815+0000] {processor.py:186} INFO - Started process (PID=7911) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:52:02.820+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:52:02.834+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:52:02.832+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:52:03.024+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:52:03.139+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:52:03.138+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:52:03.211+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:52:03.210+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:52:03.307+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.523 seconds
+[2026-11-21T07:52:33.695+0000] {processor.py:186} INFO - Started process (PID=7927) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:52:33.699+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:52:33.709+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:52:33.708+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:52:33.819+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:52:33.928+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:52:33.927+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:52:34.000+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:52:33.999+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:52:34.077+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.402 seconds
+[2026-11-21T07:53:04.512+0000] {processor.py:186} INFO - Started process (PID=7943) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:53:04.522+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:53:04.543+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:53:04.541+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:53:04.726+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:53:04.804+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:53:04.803+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:53:04.861+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:53:04.860+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:53:04.918+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.472 seconds
+[2026-11-21T07:53:35.203+0000] {processor.py:186} INFO - Started process (PID=7959) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:53:35.207+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:53:35.218+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:53:35.217+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:53:35.333+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:53:35.463+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:53:35.462+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:53:35.533+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:53:35.532+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:53:35.671+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.487 seconds
+[2026-11-21T07:54:06.000+0000] {processor.py:186} INFO - Started process (PID=7976) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:54:06.004+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:54:06.015+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:54:06.013+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:54:06.134+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:54:06.242+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:54:06.241+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:54:06.301+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:54:06.300+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:54:06.384+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.407 seconds
+[2026-11-21T07:54:36.661+0000] {processor.py:186} INFO - Started process (PID=7992) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:54:36.665+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:54:36.678+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:54:36.676+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:54:36.919+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:54:37.056+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:54:37.055+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:54:37.139+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:54:37.138+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:54:37.225+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.592 seconds
+[2026-11-21T07:55:07.507+0000] {processor.py:186} INFO - Started process (PID=8008) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:55:07.511+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:55:07.520+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:55:07.519+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:55:07.643+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:55:07.755+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:55:07.754+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:55:07.826+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:55:07.825+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:55:07.921+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.438 seconds
+[2026-11-21T07:55:38.293+0000] {processor.py:186} INFO - Started process (PID=8024) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:55:38.298+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:55:38.311+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:55:38.308+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:55:38.473+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:55:38.580+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:55:38.579+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:55:38.646+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:55:38.645+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:55:38.734+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.472 seconds
+[2026-11-21T07:56:09.050+0000] {processor.py:186} INFO - Started process (PID=8040) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:56:09.054+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:56:09.067+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:56:09.065+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:56:09.199+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:56:09.286+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:56:09.286+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:56:09.342+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:56:09.341+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:56:09.442+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.420 seconds
+[2026-11-21T07:56:40.072+0000] {processor.py:186} INFO - Started process (PID=8057) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:56:40.076+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:56:40.085+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:56:40.084+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:56:40.223+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:56:40.324+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:56:40.323+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:56:40.392+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:56:40.392+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:56:40.475+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.423 seconds
+[2026-11-21T07:57:10.755+0000] {processor.py:186} INFO - Started process (PID=8073) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:57:10.762+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:57:10.780+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:57:10.778+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:57:10.934+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:57:11.059+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:57:11.058+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:57:11.143+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:57:11.142+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:57:11.248+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.521 seconds
+[2026-11-21T07:57:41.465+0000] {processor.py:186} INFO - Started process (PID=8089) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:57:41.470+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:57:41.484+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:57:41.482+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:57:41.610+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:57:41.715+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:57:41.714+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:57:41.789+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:57:41.788+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:57:41.873+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.431 seconds
+[2026-11-21T07:58:12.802+0000] {processor.py:186} INFO - Started process (PID=8105) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:58:12.806+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:58:12.821+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:58:12.820+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:58:12.956+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:58:13.064+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:58:13.063+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:58:13.127+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:58:13.126+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:58:13.215+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.450 seconds
+[2026-11-21T07:58:43.589+0000] {processor.py:186} INFO - Started process (PID=8121) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:58:43.595+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:58:43.609+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:58:43.608+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:58:43.751+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:58:43.891+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:58:43.890+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:58:43.977+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:58:43.975+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:58:44.063+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.505 seconds
+[2026-11-21T07:59:14.655+0000] {processor.py:186} INFO - Started process (PID=8137) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:59:14.660+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:59:14.670+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:59:14.668+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:59:14.928+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:59:15.084+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:59:15.084+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:59:15.137+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:59:15.136+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:59:15.223+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.611 seconds
+[2026-11-21T07:59:46.150+0000] {processor.py:186} INFO - Started process (PID=8153) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:59:46.154+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T07:59:46.167+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:59:46.164+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:59:46.307+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T07:59:46.411+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:59:46.410+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T07:59:46.496+0000] {logging_mixin.py:190} INFO - [2026-11-21T07:59:46.493+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T07:59:46.593+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.477 seconds
+[2026-11-21T08:00:17.130+0000] {processor.py:186} INFO - Started process (PID=8169) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:00:17.140+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:00:17.150+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:00:17.149+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:00:17.338+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:00:17.437+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:00:17.436+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:00:17.491+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:00:17.490+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:00:17.665+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.560 seconds
+[2026-11-21T08:00:48.536+0000] {processor.py:186} INFO - Started process (PID=8185) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:00:48.556+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:00:48.604+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:00:48.601+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:00:48.709+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:00:48.787+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:00:48.786+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:00:48.854+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:00:48.854+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:00:48.931+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.440 seconds
+[2026-11-21T08:01:19.865+0000] {processor.py:186} INFO - Started process (PID=8201) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:01:19.893+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:01:19.905+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:01:19.903+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:01:20.053+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:01:20.148+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:01:20.147+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:01:20.206+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:01:20.206+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:01:20.281+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.439 seconds
+[2026-11-21T08:01:50.667+0000] {processor.py:186} INFO - Started process (PID=8217) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:01:50.674+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:01:50.690+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:01:50.689+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:01:50.822+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:01:50.939+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:01:50.938+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:01:51.029+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:01:51.028+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:01:51.124+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.486 seconds
+[2026-11-21T08:02:21.707+0000] {processor.py:186} INFO - Started process (PID=8234) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:02:21.712+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:02:21.723+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:02:21.721+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:02:21.842+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:02:21.946+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:02:21.945+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:02:22.008+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:02:22.007+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:02:22.089+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.411 seconds
+[2026-11-21T08:02:53.024+0000] {processor.py:186} INFO - Started process (PID=8250) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:02:53.028+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:02:53.043+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:02:53.041+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:02:53.164+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:02:53.262+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:02:53.261+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:02:53.324+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:02:53.324+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:02:53.467+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.467 seconds
+[2026-11-21T08:03:23.948+0000] {processor.py:186} INFO - Started process (PID=8266) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:03:23.951+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:03:23.970+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:03:23.966+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:03:24.104+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:03:24.197+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:03:24.196+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:03:24.257+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:03:24.257+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:03:24.335+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.417 seconds
+[2026-11-21T08:03:54.707+0000] {processor.py:186} INFO - Started process (PID=8282) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:03:54.712+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:03:54.727+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:03:54.725+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:03:54.900+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:03:55.040+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:03:55.038+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:03:55.115+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:03:55.114+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:03:55.246+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.570 seconds
+[2026-11-21T08:04:25.613+0000] {processor.py:186} INFO - Started process (PID=8299) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:04:25.620+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:04:25.631+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:04:25.630+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:04:25.771+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:04:25.864+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:04:25.863+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:04:25.929+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:04:25.928+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:04:26.001+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.418 seconds
+[2026-11-21T08:04:56.928+0000] {processor.py:186} INFO - Started process (PID=8315) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:04:56.934+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:04:56.946+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:04:56.944+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:04:57.142+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:04:57.455+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:04:57.453+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:04:57.728+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:04:57.727+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:04:57.977+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 1.084 seconds
+[2026-11-21T08:05:28.860+0000] {processor.py:186} INFO - Started process (PID=8332) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:05:28.865+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:05:28.881+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:05:28.879+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:05:29.017+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:05:29.126+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:05:29.125+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:05:29.194+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:05:29.193+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:05:29.280+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.446 seconds
+[2026-11-21T08:05:59.714+0000] {processor.py:186} INFO - Started process (PID=8348) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:05:59.719+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:05:59.732+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:05:59.731+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:05:59.873+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:05:59.999+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:05:59.998+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:06:00.127+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:06:00.126+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:06:00.257+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.577 seconds
+[2026-11-21T08:06:30.612+0000] {processor.py:186} INFO - Started process (PID=8364) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:06:30.616+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:06:30.624+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:06:30.623+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:06:30.720+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:06:30.822+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:06:30.822+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:06:30.897+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:06:30.896+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:06:30.975+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.384 seconds
+[2026-11-21T08:07:01.425+0000] {processor.py:186} INFO - Started process (PID=8380) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:07:01.429+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:07:01.439+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:07:01.438+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:07:01.766+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:07:01.861+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:07:01.860+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:07:01.921+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:07:01.920+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:07:02.232+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.838 seconds
+[2026-11-21T08:07:33.055+0000] {processor.py:186} INFO - Started process (PID=8403) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:07:33.058+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:07:33.067+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:07:33.066+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:07:33.172+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:07:33.263+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:07:33.262+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:07:33.323+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:07:33.322+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:07:33.399+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.363 seconds
+[2026-11-21T08:08:04.193+0000] {processor.py:186} INFO - Started process (PID=8419) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:08:04.197+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:08:04.211+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:08:04.209+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:08:04.327+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:08:04.420+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:08:04.419+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:08:04.495+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:08:04.494+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:08:04.587+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.423 seconds
+[2026-11-21T08:08:35.428+0000] {processor.py:186} INFO - Started process (PID=8435) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:08:35.436+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:08:35.448+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:08:35.446+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:08:35.574+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:08:35.690+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:08:35.688+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:08:35.765+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:08:35.764+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:08:35.841+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.448 seconds
+[2026-11-21T08:09:06.169+0000] {processor.py:186} INFO - Started process (PID=8451) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:09:06.176+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:09:06.192+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:09:06.191+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:09:06.334+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:09:06.458+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:09:06.457+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:09:06.560+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:09:06.559+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:09:06.667+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.553 seconds
+[2026-11-21T08:09:37.089+0000] {processor.py:186} INFO - Started process (PID=8467) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:09:37.097+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:09:37.118+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:09:37.117+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:09:37.246+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:09:37.363+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:09:37.362+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:09:37.446+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:09:37.445+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:09:37.537+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.472 seconds
+[2026-11-21T08:10:07.807+0000] {processor.py:186} INFO - Started process (PID=8483) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:10:07.811+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:10:07.825+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:10:07.824+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:10:07.944+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:10:08.066+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:10:08.065+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:10:08.135+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:10:08.134+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:10:08.211+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.425 seconds
+[2026-11-21T08:10:38.584+0000] {processor.py:186} INFO - Started process (PID=8499) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:10:38.588+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:10:38.597+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:10:38.596+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:10:38.724+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:10:38.832+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:10:38.831+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:10:38.894+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:10:38.894+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:10:38.971+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.425 seconds
+[2026-11-21T08:11:09.503+0000] {processor.py:186} INFO - Started process (PID=8515) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:11:09.509+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:11:09.518+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:11:09.517+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:11:09.662+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:11:09.792+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:11:09.791+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:11:09.870+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:11:09.869+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:11:09.977+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.507 seconds
+[2026-11-21T08:11:40.720+0000] {processor.py:186} INFO - Started process (PID=8531) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:11:40.726+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:11:40.745+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:11:40.743+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:11:40.888+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:11:40.981+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:11:40.981+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:11:41.046+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:11:41.043+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:11:41.128+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.459 seconds
+[2026-11-21T08:12:11.860+0000] {processor.py:186} INFO - Started process (PID=8547) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:12:11.866+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:12:11.880+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:12:11.879+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:12:12.024+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:12:12.134+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:12:12.134+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:12:12.205+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:12:12.205+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:12:12.296+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.476 seconds
+[2026-11-21T08:12:42.638+0000] {processor.py:186} INFO - Started process (PID=8563) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:12:42.642+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:12:42.655+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:12:42.653+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:12:42.792+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:12:42.947+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:12:42.946+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:12:43.011+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:12:43.010+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:12:43.109+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.504 seconds
+[2026-11-21T08:13:13.552+0000] {processor.py:186} INFO - Started process (PID=8579) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:13:13.557+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:13:13.575+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:13:13.573+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:13:13.717+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:13:13.844+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:13:13.842+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:13:13.918+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:13:13.917+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:13:14.028+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.503 seconds
+[2026-11-21T08:13:44.589+0000] {processor.py:186} INFO - Started process (PID=8595) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:13:44.594+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:13:44.608+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:13:44.607+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:13:44.737+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:13:44.857+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:13:44.856+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:13:44.927+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:13:44.927+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:13:45.020+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.467 seconds
+[2026-11-21T08:14:15.951+0000] {processor.py:186} INFO - Started process (PID=8612) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:14:15.957+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:14:15.975+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:14:15.972+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:14:16.142+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:14:16.316+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:14:16.315+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:14:16.515+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:14:16.514+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:14:16.661+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.739 seconds
+[2026-11-21T08:14:47.485+0000] {processor.py:186} INFO - Started process (PID=8629) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:14:47.491+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:14:47.509+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:14:47.507+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:14:47.662+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:14:47.824+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:14:47.823+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:14:47.940+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:14:47.937+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:14:48.060+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.605 seconds
+[2026-11-21T08:15:19.074+0000] {processor.py:186} INFO - Started process (PID=8645) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:15:19.080+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:15:19.093+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:15:19.091+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:15:19.236+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:15:19.662+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:15:19.661+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:15:19.825+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:15:19.825+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:15:19.885+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.843 seconds
+[2026-11-21T08:15:50.663+0000] {processor.py:186} INFO - Started process (PID=8661) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:15:50.680+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:15:50.712+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:15:50.709+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:15:50.908+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:15:51.037+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:15:51.036+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:15:51.082+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:15:51.082+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:15:51.156+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.540 seconds
+[2026-11-21T08:16:22.053+0000] {processor.py:186} INFO - Started process (PID=8677) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:16:22.058+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:16:22.068+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:16:22.067+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:16:22.197+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:16:22.310+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:16:22.309+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:16:22.387+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:16:22.386+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:16:22.502+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.484 seconds
+[2026-11-21T08:16:53.358+0000] {processor.py:186} INFO - Started process (PID=8693) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:16:53.369+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:16:53.387+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:16:53.386+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:16:53.516+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:16:53.644+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:16:53.643+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:16:53.708+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:16:53.708+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:16:53.792+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.481 seconds
+[2026-11-21T08:17:24.875+0000] {processor.py:186} INFO - Started process (PID=8709) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:17:24.879+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:17:24.889+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:17:24.887+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:17:25.018+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:17:25.134+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:17:25.133+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:17:25.201+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:17:25.200+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:17:25.336+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.492 seconds
+[2026-11-21T08:17:56.413+0000] {processor.py:186} INFO - Started process (PID=8725) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:17:56.421+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:17:56.443+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:17:56.441+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:17:56.583+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:17:56.729+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:17:56.728+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:17:56.948+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:17:56.947+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:17:57.155+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.778 seconds
+[2026-11-21T08:18:27.399+0000] {processor.py:186} INFO - Started process (PID=8740) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:18:27.403+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:18:27.413+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:18:27.412+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:18:27.565+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:18:27.786+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:18:27.785+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:18:27.864+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:18:27.863+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:18:27.961+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.596 seconds
+[2026-11-21T08:18:58.444+0000] {processor.py:186} INFO - Started process (PID=8756) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:18:58.448+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:18:58.456+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:18:58.455+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:18:58.569+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:18:58.666+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:18:58.665+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:18:58.725+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:18:58.725+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:18:58.794+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.370 seconds
+[2026-11-21T08:19:29.082+0000] {processor.py:186} INFO - Started process (PID=8772) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:19:29.089+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:19:29.100+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:19:29.099+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:19:29.230+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:19:29.350+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:19:29.349+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:19:29.414+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:19:29.413+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:19:29.483+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.427 seconds
+[2026-11-21T08:19:59.729+0000] {processor.py:186} INFO - Started process (PID=8788) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:19:59.733+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:19:59.747+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:19:59.745+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:19:59.870+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:19:59.968+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:19:59.967+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:20:00.055+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:20:00.054+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:20:00.167+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.462 seconds
+[2026-11-21T08:20:30.458+0000] {processor.py:186} INFO - Started process (PID=8804) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:20:30.462+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:20:30.472+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:20:30.471+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:20:30.611+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:20:30.737+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:20:30.736+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:20:30.834+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:20:30.833+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:20:30.984+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.544 seconds
+[2026-11-21T08:21:01.254+0000] {processor.py:186} INFO - Started process (PID=8820) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:21:01.258+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:21:01.270+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:21:01.268+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:21:01.376+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:21:01.467+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:21:01.467+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:21:01.529+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:21:01.528+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:21:01.622+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.387 seconds
+[2026-11-21T08:21:31.987+0000] {processor.py:186} INFO - Started process (PID=8836) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:21:31.990+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:21:32.004+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:21:32.000+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:21:32.127+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:21:32.272+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:21:32.270+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:21:32.359+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:21:32.357+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:21:32.457+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.498 seconds
+[2026-11-21T08:22:03.028+0000] {processor.py:186} INFO - Started process (PID=8852) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:22:03.038+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:22:03.047+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:22:03.046+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:22:03.304+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:22:03.401+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:22:03.400+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:22:03.453+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:22:03.452+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:22:03.572+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.565 seconds
+[2026-11-21T08:22:34.063+0000] {processor.py:186} INFO - Started process (PID=8869) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:22:34.068+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:22:34.079+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:22:34.078+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:22:34.203+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:22:34.309+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:22:34.308+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:22:34.376+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:22:34.376+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:22:34.454+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.415 seconds
+[2026-11-21T08:23:04.832+0000] {processor.py:186} INFO - Started process (PID=8885) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:23:04.837+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:23:04.848+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:23:04.846+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:23:04.977+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:23:05.075+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:23:05.074+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:23:05.136+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:23:05.136+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:23:05.223+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.426 seconds
+[2026-11-21T08:23:35.583+0000] {processor.py:186} INFO - Started process (PID=8901) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:23:35.587+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:23:35.595+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:23:35.594+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:23:35.706+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:23:35.797+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:23:35.796+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:23:35.848+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:23:35.847+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:23:36.059+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.497 seconds
+[2026-11-21T08:24:06.258+0000] {processor.py:186} INFO - Started process (PID=8917) to work on /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:24:06.263+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/create_student_performance_dag.py for tasks to queue
+[2026-11-21T08:24:06.275+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:24:06.273+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:24:06.401+0000] {processor.py:925} INFO - DAG(s) 'create_analytics_student_performance' retrieved from /opt/airflow/dags/create_student_performance_dag.py
+[2026-11-21T08:24:06.642+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:24:06.641+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-11-21T08:24:06.737+0000] {logging_mixin.py:190} INFO - [2026-11-21T08:24:06.736+0000] {dag.py:4180} INFO - Setting next_dagrun for create_analytics_student_performance to None, run_after=None
+[2026-11-21T08:24:06.825+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/create_student_performance_dag.py took 0.605 seconds
